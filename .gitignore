@@ -1,0 +1,14 @@
+/node_modules
+/.next/
+/out/
+/data
+.vercel
+.env*
+*.log
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+.playwright-mcp
+
+.vercel
+.env*
