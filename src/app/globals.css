@@ -91,3 +91,10 @@ body {
   .drift, .marquee, .rise { animation: none; }
   html { scroll-behavior: auto; }
 }
+
+/* Detail pass (design.md): short elastic pop to confirm an action, and a tiny press squeeze.
+   Uses the independent "scale" property so it never fights other transforms. */
+@keyframes pop { 0% { scale: .82; } 55% { scale: 1.14; } 100% { scale: 1; } }
+.pop { animation: pop .38s cubic-bezier(.34, 1.56, .64, 1) both; }
+button:not(:disabled):active, a.btn:active { scale: .97; transition: scale .12s ease; }
+@media (prefers-reduced-motion: reduce) { .pop { animation: none !important; } button:not(:disabled):active, a.btn:active { scale: 1; } }
